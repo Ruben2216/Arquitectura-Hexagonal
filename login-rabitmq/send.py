@@ -55,15 +55,22 @@ async def update_user(username: str, new_password: str):
 
 @app.get("/get_users/")
 async def get_users():
-    connection = await aio_pika.connect_robust("amqp://guest:guest@localhost:5678/")
-    async with connection:
-        channel = await connection.channel()
-        message = json.dumps({"action": "get_users"})
-        await channel.default_exchange.publish(
-            aio_pika.Message(body=message.encode(), delivery_mode=aio_pika.DeliveryMode.PERSISTENT),
-            routing_key="LOGIN"
+    import mysql.connector
+    try:
+        db = mysql.connector.connect(
+            host="localhost",
+            user="root",
+            password="1234",
+            database="login_db"
         )
-    return {"status": "Solicitud de obtencion de usuarios en cola"}
+        cursor = db.cursor()
+        cursor.execute("SELECT username FROM users")
+        users = [user[0] for user in cursor.fetchall()]
+        cursor.close()
+        db.close()
+        return {"status": "ok", "users": users}
+    except Exception as e:
+        return {"status": "error", "message": str(e)}
 
 if __name__ == "__main__":
     import uvicorn

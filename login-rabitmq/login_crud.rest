@@ -1,0 +1,14 @@
+### Registrar usuario
+POST http://localhost:8000/register/?username=jose&password=1234
+
+### Login
+POST http://localhost:8000/login/?username=jose&password=1234
+
+### Actualizar contraseña
+PUT http://localhost:8000/update/?username=jose&new_password=654321
+
+### Eliminar usuario
+DELETE http://localhost:8000/delete/?username=jose
+
+### obtener todos los usuarios
+GET http://localhost:8000/get_users/

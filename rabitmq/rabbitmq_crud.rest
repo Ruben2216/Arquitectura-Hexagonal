@@ -1,0 +1,12 @@
+POST http://localhost:8000/send/?message=Hola desde HTTP!
+Content-Type: application/json
+
+###
+
+POST http://localhost:8000/send/?message=Este es un mensaje de prueba
+Content-Type: application/json
+
+###
+
+POST http://localhost:8000/send/?message=Mensaje con espacios y caracteres especiales ñáéíóú
+Content-Type: application/json

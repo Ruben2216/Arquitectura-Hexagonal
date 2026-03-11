@@ -94,11 +94,11 @@ Técnico Asignado: {tecnico}
         channel = connection.channel()
         
         # Declarar la cola
-        channel.queue_declare(queue='LOGIN')
+        channel.queue_declare(queue='taller')
         
         # Configurar el consumidor
         channel.basic_consume(
-            queue='LOGIN',
+            queue='taller',
             auto_ack=True,
             on_message_callback=self.callback
         )

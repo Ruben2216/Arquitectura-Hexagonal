@@ -1,9 +1,9 @@
 
 
-CREATE DATABASE IF NOT EXISTS tallerMecanico;
+CREATE DATABASE  tallerMecanico;
 USE tallerMecanico;
 
-CREATE TABLE IF NOT EXISTS reparaciones (
+CREATE TABLE reparaciones (
     id INT AUTO_INCREMENT PRIMARY KEY,
     maquina VARCHAR(100) UNIQUE NOT NULL,
     error VARCHAR(255) NOT NULL,

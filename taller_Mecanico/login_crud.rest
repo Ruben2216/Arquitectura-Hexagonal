@@ -3,26 +3,25 @@ POST http://localhost:8000/registro-falla/
 Content-Type: application/json
 
 {
-    "maquina": "TORNO-002",
+    "maquina": "Motor1",
     "error": "Motor sobrecalentado, hace ruido extraño",
     "tecnico": "Juan Pérez"
 }
 
 ###
 
-### Registrar otra falla
+### Registrar 
 POST http://localhost:8000/registro-falla/
 Content-Type: application/json
 
 {
-    "maquina": "FRESADORA-04",
+    "maquina": "Taladro11",
     "error": "Fuga de aceite en el sistema hidráulico",
     "tecnico": "María García"
 }
 
 ###
 
-### Obtener todas las órdenes de reparación
 GET http://localhost:8000/ordenes/
 
 ###

@@ -5,3 +5,59 @@ Fecha: 2026-03-10 18:01:59.130625
 Máquina: FRESADORA-04
 Error: Fuga de aceite en el sistema hidráulico
 Técnico Asignado: María García
+
+--------------------
+ORDEN DE REPARACIÓN
+Fecha: 2026-03-10 18:08:49.537495
+Máquina: TORNO-0021
+Error: Motor sobrecalentado, hace ruido extraño
+Técnico Asignado: Juan Pérez
+
+--------------------
+ORDEN DE REPARACIÓN
+Fecha: 2026-03-10 18:08:49.671580
+Máquina: FRESADORA-042
+Error: Fuga de aceite en el sistema hidráulico
+Técnico Asignado: María García
+
+--------------------
+ORDEN DE REPARACIÓN
+Fecha: 2026-03-10 18:13:12.064285
+Máquina: Motor
+Error: Motor sobrecalentado, hace ruido extraño
+Técnico Asignado: Juan Pérez
+
+--------------------
+ORDEN DE REPARACIÓN
+Fecha: 2026-03-10 18:13:50.913436
+Máquina: Taladro
+Error: Fuga de aceite en el sistema hidráulico
+Técnico Asignado: María García
+
+--------------------
+ORDEN DE REPARACIÓN
+Fecha: 2026-03-10 18:20:27.954910
+Máquina: Motor
+Error: Motor sobrecalentado, hace ruido extraño
+Técnico Asignado: Juan Pérez
+
+--------------------
+ORDEN DE REPARACIÓN
+Fecha: 2026-03-10 18:20:28.684388
+Máquina: Taladro
+Error: Fuga de aceite en el sistema hidráulico
+Técnico Asignado: María García
+
+--------------------
+ORDEN DE REPARACIÓN
+Fecha: 2026-03-10 18:22:40.430166
+Máquina: Motor1
+Error: Motor sobrecalentado, hace ruido extraño
+Técnico Asignado: Juan Pérez
+
+--------------------
+ORDEN DE REPARACIÓN
+Fecha: 2026-03-10 18:22:43.930982
+Máquina: Taladro1
+Error: Fuga de aceite en el sistema hidráulico
+Técnico Asignado: María García

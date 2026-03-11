@@ -1,0 +1,7 @@
+
+--------------------
+ORDEN DE REPARACIÓN
+Fecha: 2026-03-10 18:01:59.130625
+Máquina: FRESADORA-04
+Error: Fuga de aceite en el sistema hidráulico
+Técnico Asignado: María García

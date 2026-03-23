@@ -1,0 +1,15 @@
+@baseUrl = http://localhost:8002
+@usuarioId = 2
+
+### POST 
+POST {{baseUrl}}/pedidos
+Content-Type: application/json
+
+{
+  "usuario_id": {{usuarioId}},
+  "descripcion": "Pedido de material mause",
+  "cantidad": 5
+}
+
+### GET 
+GET {{baseUrl}}/pedidos/{{usuarioId}}

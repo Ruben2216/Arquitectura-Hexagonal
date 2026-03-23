@@ -1,0 +1,21 @@
+
+@baseUrl = http://localhost:8001
+@usuarioId = 2
+
+### POST 
+POST {{baseUrl}}/usuarios
+Content-Type: application/json
+
+{
+  "nombre_usuario": "ruben_clemente",
+  "correo": "jose.clemente48@unach.mx",
+  "telefono": "123456789"
+}
+
+### 
+GET {{baseUrl}}/usuarios
+
+### 
+GET {{baseUrl}}/usuarios/{{usuarioId}}
+
+
